@@ -26,4 +26,13 @@
 3. **Semi, 12 to 4.** Full round-robin of the twelve, both orders (132 judgments). The top four by wins advanced: the sealed protein shaker (22), the Fitbit (20), eye contact mid-grunt (18) and the one-trip groceries (16).
 4. **Final, 4 to 1.** Three separate judges each ran the full round-robin in both orders (36 judgments). The Fitbit line won all 18 of its judgments; the judges disagreed about second to fourth place but not about first.
 
-The judges were fresh model instances that had not seen the candidates being written, so the pick is not anchored on the author's own favourite. It is still a local proxy for the real judge, not a prediction of the leaderboard.
+**In numbers:** 48 candidates, 312 pairwise judgments (144 screen + 132 semi + 36 final), and a final the winner took 18 wins out of 18.
+
+The judges were fresh model instances that had not seen the candidates being written, so the pick is not anchored on the author's own favourite.
+
+### Caveats
+
+- **The semi and the final disagree.** The semi's single judge ranked the protein shaker first (22 wins) and beat the Fitbit with it in both orders; all three final judges reversed that, and the shaker finished last of the four with 4 wins of 18. The final was trusted because it had three judges rather than one.
+- **The rankings are too tidy.** Every screening group came out 6-4-2-0 and the semi came out 22, 20, 18 ... 0, with no upsets and no order effects. The judges probably formed one overall ranking each rather than judging every pair fresh.
+
+So the result is firm as "three separate judges each preferred this line to the other finalists" and weak as a fine-grained ranking. It is a local proxy for the real judge, not a prediction of the leaderboard.
